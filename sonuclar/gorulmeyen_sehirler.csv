@@ -1,0 +1,7 @@
+Model,Grup,Satır,Doğruluk,Dengeli Doğruluk
+Random Forest,Eğitimde olan şehirler,4568,0.7970665499124343,0.8065437513667244
+Random Forest,Hiç görülmeyen şehirler,422,0.8436018957345972,0.644868052103559
+XGBoost,Eğitimde olan şehirler,4568,0.8023204903677759,0.8000883170472958
+XGBoost,Hiç görülmeyen şehirler,422,0.8507109004739336,0.6502165488944609
+MLP,Eğitimde olan şehirler,4568,0.7419001751313485,0.7149256252136486
+MLP,Hiç görülmeyen şehirler,422,0.7582938388625592,0.6882691467946095
